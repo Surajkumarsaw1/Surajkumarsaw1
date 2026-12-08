@@ -1,4 +1,4 @@
-### Hi, I'm Suraj Kumar Saw
+<img src="assets/banner.svg" alt="Suraj Kumar Saw · Application Security · Python · Backend" width="100%">
 
 Security-minded Python developer.
 

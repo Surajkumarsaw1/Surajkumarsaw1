@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="t">
+  <title id="t">Suraj Kumar Saw · Application security · Python · Backend</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.12" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#00ff88" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#00ff88" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, "Liberation Mono", Menlo, monospace; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="240" rx="14" fill="#0a0a0a"/>
+  <rect width="1200" height="240" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="240" rx="14" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="14" fill="none" stroke="#2a2a2a"/>
+
+  <!-- window bar -->
+  <circle cx="34" cy="30" r="6" fill="#ff5f56"/>
+  <circle cx="54" cy="30" r="6" fill="#ffbd2e"/>
+  <circle cx="74" cy="30" r="6" fill="#27c93f"/>
+  <text x="100" y="35" class="mono" font-size="14" fill="#666">~/surajkumarsaw1</text>
+
+  <!-- prompt -->
+  <text x="48" y="88" class="mono" font-size="20" fill="#00ff88">▶ <tspan fill="#888">whoami</tspan></text>
+
+  <!-- name -->
+  <text x="48" y="146" class="mono" font-size="50" font-weight="700" fill="#f0f0f0" letter-spacing="-1">Suraj Kumar Saw<tspan class="cursor" fill="#00ff88">_</tspan></text>
+
+  <!-- role line -->
+  <text x="48" y="192" class="mono" font-size="21" fill="#00ff88">Application Security <tspan fill="#555">·</tspan> Python <tspan fill="#555">·</tspan> Backend</text>
+
+  <!-- right side: a quiet code motif -->
+  <g class="mono" font-size="15" fill="#00ff88" fill-opacity="0.38">
+    <text x="800" y="84">{</text>
+    <text x="820" y="110">"ex": "HighRadius, product security",</text>
+    <text x="820" y="136">"tryhackme": "top 10%",</text>
+    <text x="820" y="162">"status": "open_to_work"</text>
+    <text x="800" y="188">}</text>
+  </g>
+</svg>
